@@ -7,6 +7,7 @@ import { databaseConfig } from './config/database.config';
 import { AuthModule } from './modules/auth/auth.module';
 import { UsersModule } from './modules/users/users.module';
 import { User } from './entities/user.entity';
+import { DjeModule } from './modules/dje/dje.module';
 
 @Module({
   imports: [
@@ -22,6 +23,7 @@ import { User } from './entities/user.entity';
     TypeOrmModule.forFeature([User]),
     AuthModule,
     UsersModule,
+    DjeModule,
   ],
   controllers: [AppController],
   providers: [AppService],

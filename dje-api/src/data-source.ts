@@ -2,8 +2,7 @@ import { DataSource } from 'typeorm';
 import { config } from 'dotenv';
 import { User } from './entities/user.entity';
 import { DjeToken } from './entities/dje-token.entity';
-import { AuthLog } from './entities/auth-log,entity';
-
+import { AuthLog } from './entities/auth-log.entity';
 config();
 
 export const AppDataSource = new DataSource({
