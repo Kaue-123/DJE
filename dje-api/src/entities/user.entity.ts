@@ -7,7 +7,7 @@ import {
     DeleteDateColumn,
     OneToMany,
   } from 'typeorm';
-  import { AuthLog } from './auth-log,entity';
+  import { AuthLog } from './auth-log.entity';
   
   export enum UserRole {
     ADMIN = 'admin',
