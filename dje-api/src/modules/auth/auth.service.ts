@@ -9,7 +9,7 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import * as bcrypt from 'bcrypt';
 import { UsersService } from '../users/users.service';
-import { AuthLog, AuthLogAction } from '../../entities/auth-log,entity';
+import { AuthLog, AuthLogAction } from '../../entities/auth-log.entity';
 import { JwtPayload } from './strategies/jwt.strategy';
 
 @Injectable()
